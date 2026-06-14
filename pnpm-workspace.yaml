@@ -1,7 +1,0 @@
-packages:
-  - 'hoppscotch-backend'
-  - 'hoppscotch-selfhost-web'
-  - 'hoppscotch-sh-admin'
-  - 'packages/**'
-
-minimumReleaseAge: 4320
